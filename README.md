@@ -2,7 +2,7 @@
 
 Yihan Chen, Huan Ren, Wenfei Yang, Hang Du, Tianzhu Zhang, Feng Wu
 
-ECCV 2026 · [Paper](https://arxiv.org/abs/2609.16727) · [Pretrained models](#pretrained-models)
+ECCV 2026 · [Project Page](https://cyhhzo02.github.io/PriorPose/) · [Interactive Demo](https://cyhhzo02.github.io/PriorPose/#demo) · [Paper](https://arxiv.org/abs/2609.16727) · [Pretrained models](#pretrained-models)
 
 This repository provides the implementation of **PriorPose** for
 category-level 6D object pose estimation on
