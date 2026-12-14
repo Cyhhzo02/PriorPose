@@ -1,0 +1,25 @@
+Dataset credits
+
+REAL275 images and depth samples from He Wang et al. (CVPR 2019)
+Normalized Object Coordinate Space for Category-Level 6D Object Pose and Size Estimation
+https://geometry.stanford.edu/projects/NOCS_CVPR2019/
+https://github.com/hughw19/NOCS_CVPR2019#datasets
+The data is for non-commercial use only. The images are compressed for web
+display. Crops, sampled depth, predicted shapes and poses illustrate PriorPose.
+
+The dataset terms apply separately from the software license.
+
+Research software notices
+
+PriorPose
+
+This codebase is derived in part from AG-Pose and retains its MIT license and
+copyright notice. The NOCS/HouseCat6D evaluation code is adapted from AG-Pose,
+NOCS, DualPoseNet and CATRE as identified in the corresponding source headers.
+The bundled PointNet++ CUDA extension retains its upstream source headers.
+
+DINOv2 source is obtained from its official repository by the setup script.
+The supplied model checkpoint includes the frozen DINOv2-S/14 backbone
+parameters from Meta AI. DINOv2 code and model weights are provided under the
+Apache License 2.0; see third_party/DINOv2-LICENSE and
+https://github.com/facebookresearch/dinov2.
